@@ -4,9 +4,9 @@
 
 |File|Description|
 |-|-|
-|`baseline\_astar.py`|Task 1: A\* baseline with constant 100 km/h speed|
-|`fuzzy\_system.py`|Task 2: Fuzzy Inference System (implemented from scratch)|
-|`integrated\_system.py`|Task 3: Integrated hybrid A\* + FIS + replanning agent|
+|`baseline_astar.py`|Task 1: A\* baseline with constant 100 km/h speed|
+|`fuzzy_system.py`|Task 2: Fuzzy Inference System (implemented from scratch)|
+|`integrated_system.py`|Task 3: Integrated hybrid A\* + FIS + replanning agent|
 
 ## Dependencies
 
@@ -43,13 +43,13 @@ To verify your installed versions:
 **Windows / macOS:**
 
 ```
-python -c "import numpy, matplotlib; print(numpy.\_\_version\_\_, matplotlib.\_\_version\_\_)"
+python -c "import numpy, matplotlib; print(numpy.__version__, matplotlib.__version__)"
 ```
 
 **Linux:**
 
 ```
-python3 -c "import numpy, matplotlib; print(numpy.\_\_version\_\_, matplotlib.\_\_version\_\_)"
+python3 -c "import numpy, matplotlib; print(numpy.__version__, matplotlib.__version__)"
 ```
 
 ## How to Run
@@ -59,7 +59,7 @@ python3 -c "import numpy, matplotlib; print(numpy.\_\_version\_\_, matplotlib.\_
 ### Task 1 — Baseline A\* (constant 100 km/h)
 
 ```
-python baseline\_astar.py
+python baseline_astar.py
 ```
 
 Outputs: full A\* search trace (g, h, f per node), resulting path, distance, and travel time.
@@ -67,20 +67,20 @@ Outputs: full A\* search trace (g, h, f per node), resulting path, distance, and
 ### Task 2 — Fuzzy Inference System
 
 ```
-python fuzzy\_system.py
+python fuzzy_system.py
 ```
 
 Outputs:
 
-* `fig\_membership\_functions.png` — all three membership function plots
-* `fig\_rule\_matrix.png`          — 3×3 rule matrix heatmap
-* `fig\_defuzzification.png`      — defuzzification output for a representative segment
+* `fig_membership_functions.png` — all three membership function plots
+* `fig_rule_matrix.png`          — 3×3 rule matrix heatmap
+* `fig_defuzzification.png`      — defuzzification output for a representative segment
 * Printed speed lookup table for all linguistic label combinations
 
 ### Task 3 — Integrated System + Replanning
 
 ```
-python integrated\_system.py
+python integrated_system.py
 ```
 
 Outputs: initial plans and replanning results for fragility levels low / medium / high, plus a side-by-side comparison table.
